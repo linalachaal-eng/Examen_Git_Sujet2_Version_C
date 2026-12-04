@@ -1,0 +1,85 @@
+@1
+Question 1. Vous avez supprimé par erreur app.css (déjà enregistré dans un commit) depuis l'explorateur de fichiers. Quelle commande le récupère ?
+   a) git push app.css
+   b) git restore app.css
+   c) git add app.css
+   d) git commit app.css
+@2
+Question 2. Sur GitHub, qui peut voir un dépôt « Private » ?
+   a) tout le monde, même sans compte GitHub
+   b) personne, pas même le propriétaire
+   c) seulement le propriétaire et les collaborateurs invités
+   d) tous les utilisateurs connectés à GitHub
+@3
+Question 3. Que montre la commande git diff, sans option ?
+   a) les modifications des fichiers qui ne sont pas encore dans la zone de staging
+   b) les différences entre votre dépôt et GitHub
+   c) la liste des fichiers suivis par Git
+   d) toutes les modifications depuis la création du dépôt
+@4
+Question 4. La commande git pull correspond à :
+   a) un git fetch suivi d'une fusion de la branche distante
+   b) un git push suivi d'un git fetch
+   c) un git clone suivi d'un git commit
+   d) un git add suivi d'un git commit
+@5
+Question 5. Vous tapez git add index.html, puis vous annulez votre modification dans l'éditeur et vous enregistrez le fichier. Que contiendra le commit si vous tapez git commit -m "maj" ?
+   a) aucun fichier
+   b) la version actuelle du fichier, sans la modification
+   c) une erreur : le fichier a changé
+   d) la version de index.html qui était dans la zone de staging (celle du git add)
+@6
+Question 6. Vous êtes sur la branche test et vous faites un commit. Que devient la branche main ?
+   a) elle ne change pas : elle pointe toujours vers le même commit
+   b) elle reçoit aussi le nouveau commit
+   c) elle est supprimée
+   d) Git la fusionne automatiquement avec test
+@7
+Question 7. Après une fusion réussie de la branche feature dans main, que devient la branche feature ?
+   a) elle est renommée main
+   b) elle existe toujours, tant que vous ne la supprimez pas
+   c) elle est vidée de ses commits
+   d) elle est supprimée automatiquement
+@8
+Question 8. Quelle commande affiche les dépôts distants configurés, avec leur adresse ?
+   a) git log -v
+   b) git branch -v
+   c) git status -v
+   d) git remote -v
+@9
+B2 - Mot (1) de la phrase : Plus tard, je crée une (1) ... pour demander à l'équipe de relire ma branche feature/remove-item avant de la fusionner dans main. Pour voir les lignes modifiées, l'équipe ouvre l'onglet (2) ... Après la fusion, je clique sur (3) ... pour supprimer la branche sur GitHub.
+   a) Fork
+   b) Issue
+   c) Release
+   d) Pull request
+@10
+B2 - Mot (2) de la phrase : Plus tard, je crée une (1) ... pour demander à l'équipe de relire ma branche feature/remove-item avant de la fusionner dans main. Pour voir les lignes modifiées, l'équipe ouvre l'onglet (2) ... Après la fusion, je clique sur (3) ... pour supprimer la branche sur GitHub.
+   a) Insights
+   b) Files changed
+   c) Settings
+   d) Wiki
+@11
+B2 - Mot (3) de la phrase : Plus tard, je crée une (1) ... pour demander à l'équipe de relire ma branche feature/remove-item avant de la fusionner dans main. Pour voir les lignes modifiées, l'équipe ouvre l'onglet (2) ... Après la fusion, je clique sur (3) ... pour supprimer la branche sur GitHub.
+   a) Archive
+   b) Close
+   c) Delete branch
+   d) Revert
+@12
+A3 b) De retour sur main, vous ne voyez plus le fichier cart.html dans le dossier. Est-il perdu ?
+   a) Oui : il a été supprimé quand vous êtes revenu sur main
+   b) Oui : il faut le recréer à partir du contenu donné
+   c) Non : il est toujours dans le dossier, mais caché
+   d) Non : il est enregistré dans le commit de la branche feature/cart ; il réapparaît quand on revient sur cette branche
+@13
+A4 b) Si vous supprimez ensuite la branche feature/cart, le fichier cart.html disparaîtra-t-il de main ?
+   a) Oui, sauf si vous avez fait un git push
+   b) Non : son commit fait maintenant partie de main grâce à la fusion ; supprimer la branche ne le supprime pas
+   c) Oui : supprimer une branche supprime aussi ses fichiers
+   d) Non, mais le fichier devient vide
+@15
+A6 a) Pourquoi Git n'a-t-il pas pu fusionner automatiquement ?
+   a) La branche feature/banner a été créée avant le dernier commit de main
+   b) Deux branches ne peuvent jamais modifier le même fichier
+   c) index.html n'a pas été ajouté avec git add avant la fusion
+   d) Les deux branches ont modifié différemment la même ligne de index.html
+@fin

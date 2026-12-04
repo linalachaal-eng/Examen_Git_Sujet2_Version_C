@@ -1,0 +1,86 @@
+EXAMEN - Sujet 2 - Version C
+
+Contexte : vous faites partie de l'equipe qui developpe l'application web Shopping List. Le dossier shopping-app existe deja et contient index.html, app.css et main.js. Aucun depot Git n'existe encore ; la fenetre Git Bash est ouverte dans le dossier parent de shopping-app (le dossier travail). La branche principale s'appelle main.
+
+Regles : vous tapez reellement les commandes dans Git Bash. Ecrivez exactement les noms de fichiers, de branches et les messages de commit.
+Les questions marquees REPONDEZ DANS LA PAGE se repondent dans la page (ou avec la commande qcm). Faites les questions dans l'ordre.
+
+
+=== PARTIE A – GIT : TRAVAILLER AVEC LES BRANCHES (9,5 POINTS) ===
+
+--- A1 (1 point) ---
+Tapez, dans l'ordre, les commandes pour :
+  1. vous placer dans le dossier shopping-app et y initialiser un dépôt Git ;
+  2. déclarer votre nom et votre adresse e-mail pour tous vos projets ;
+  3. réaliser le premier commit, de message « Initial version », contenant tous les fichiers.
+
+--- A2 (1,5 point) ---
+Création des branches. Vous êtes sur main.
+  a) Tapez les commandes qui créent les deux branches feature/cart et feature/remove-item à partir de main, sans changer de branche. (0,5 point)
+  b) Tapez la commande unique qui crée une troisième branche feature/sort et vous place immédiatement dessus. (0,5 point)
+  c) Sur feature/sort, ajoutez à la fin de main.js (déjà suivi par Git) la ligne ci-dessous. Tapez la commande unique qui ajoute cette modification à la zone de staging et l'enregistre dans un commit de message « Add sort », puis revenez sur main. (0,5 point)
+      function sortItems(list) { }
+
+--- A3 (1,5 point) ---
+Travailler sur une branche puis revenir sur main.
+  a) Placez-vous sur feature/cart, créez le fichier cart.html avec le contenu ci-dessous (bouton « Copier »), enregistrez-le dans un commit de message « Add cart page », puis revenez sur main. (1 point)
+      <!DOCTYPE html>
+      <html lang="fr">
+      <head>
+          <meta charset="UTF-8">
+          <title>Shopping List - Panier</title>
+          <link rel="stylesheet" href="app.css">
+      </head>
+      <body>
+          <h1>Mon Panier</h1>
+          <form id="addForm">
+              <input type="text" placeholder="Nom de l'article" required>
+              <button type="submit">Valider</button>
+          </form>
+          <script src="main.js"></script>
+      </body>
+      </html>
+  b) De retour sur main, vous ne voyez plus le fichier cart.html dans le dossier. Est-il perdu ? REPONDEZ DANS LA PAGE  (0,5 point)
+      -> REPONDEZ DANS LA PAGE (question 12 de la commande qcm)
+
+--- A4 (2 points) ---
+Fusionner et supprimer des branches. Vous êtes sur main.
+  a) Tapez la commande qui fusionne la branche feature/cart dans main. (0,5 point)
+  b) Si vous supprimez ensuite la branche feature/cart, le fichier cart.html disparaîtra-t-il de main ? REPONDEZ DANS LA PAGE  (0,5 point)
+      -> REPONDEZ DANS LA PAGE (question 13 de la commande qcm)
+  c) La branche feature/cart est maintenant fusionnée. Tapez la commande qui la supprime. (0,5 point)
+  d) La commande git branch -d feature/sort serait refusée, car son commit « Add sort » n'a jamais été fusionné. Tapez la commande qui supprime quand même cette branche. (0,5 point)
+
+--- A5 (1,5 point) ---
+Branches et historique. Tapez la commande qui :
+  a) indique la branche sur laquelle vous vous trouvez et l'état des fichiers du dossier ; (0,5 point)
+  b) affiche uniquement les 4 derniers commits de l'historique ; (0,5 point)
+  c) affiche uniquement les commits dont vous êtes l'auteur (avec le nom déclaré en A1), à raison d'un commit par ligne. (0,5 point)
+
+--- A6 – Fusion et conflit (2 points) ---
+Reproduisez la situation :
+  1. Créez la branche feature/banner et allez dessus. Dans index.html, remplacez la ligne <h1>Ma Liste de Courses</h1> par la ligne ci-dessous, puis faites un commit.
+      <h1>Ma Liste de Courses - Promo</h1>
+  2. Revenez sur main. Remplacez cette même ligne par la ligne ci-dessous, puis faites un commit.
+      <h1>Ma Liste de Courses - Accueil</h1>
+  3. Vous êtes sur main : tapez git merge feature/banner. Git affiche :
+      Auto-merging index.html
+      CONFLICT (content): Merge conflict in index.html
+      Automatic merge failed; fix conflicts and then commit the result.
+  a) Répondez dans cette page : pourquoi Git n'a-t-il pas pu fusionner automatiquement ? (0,5 point)
+      -> REPONDEZ DANS LA PAGE (question 15 de la commande qcm)
+  b) Vous décidez de garder la ligne de la branche feature/banner. Corrigez le fichier index.html en conséquence. (0,5 point)
+  c) Tapez les deux commandes qui terminent la fusion. (1 point)
+
+
+=== PARTIE B – GITHUB (2,5 POINTS) ===
+
+--- B1 (1 point) ---
+Le dépôt GitHub vide de l'équipe est remplacé ici par le dépôt distant ../../distant/shopping-app.git (adresse à utiliser depuis le dossier shopping-app).
+  a) Tapez la commande qui ajoute ce dépôt distant sous le nom origin. (0,5 point)
+  b) Tapez la commande qui envoie main sur le dépôt distant en la liant à la branche distante. (0,5 point)
+
+--- B2 – Pull request (1,5 point) ---
+Complétez la phrase avec les mots proposés (0,5 point par mot).
+  Plus tard, je crée une (1) ... pour demander à l'équipe de relire ma branche feature/remove-item avant de la fusionner dans main. Pour voir les lignes modifiées, l'équipe ouvre l'onglet (2) ... Après la fusion, je clique sur (3) ... pour supprimer la branche sur GitHub.   -> REPONDEZ DANS LA PAGE (questions 9, 10 et 11 de la commande qcm)
+

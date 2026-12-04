@@ -1,0 +1,41 @@
+{
+  "terminal.integrated.profiles.windows": {
+    "Examen (Git Bash)": {
+      "source": "Git Bash",
+      "args": [
+        "--rcfile",
+        "outils/rc.sh",
+        "-i"
+      ]
+    }
+  },
+  "terminal.integrated.defaultProfile.windows": "Examen (Git Bash)",
+  "terminal.integrated.profiles.linux": {
+    "Examen (bash)": {
+      "path": "bash",
+      "args": [
+        "--rcfile",
+        "outils/rc.sh",
+        "-i"
+      ]
+    }
+  },
+  "terminal.integrated.defaultProfile.linux": "Examen (bash)",
+  "terminal.integrated.cwd": "${workspaceFolder}",
+  "files.exclude": {
+    "outils": true,
+    "reponses": true,
+    "distant": true,
+    ".vscode": true
+  },
+  "git.enabled": true,
+  "git.autoRepositoryDetection": true,
+  "git.repositoryScanMaxDepth": 2,
+  "git.scanRepositories": [
+    "travail/shopping-app"
+  ],
+  "git.openRepositoryInParentFolders": "never",
+  "git.autofetch": false,
+  "git.enableSmartCommit": true,
+  "git.suggestSmartCommit": true
+}

@@ -1,0 +1,2 @@
+1796387038	13:23:58	travail	OK	cd shopping-app
+1796387177	13:26:17	travail/shopping-app	OK	git config --global user.name "lina lachaal"

@@ -1,0 +1,1 @@
+window.V={"NOM":"lina","PRENOM":"lachaal","GROUPE":"g2","SUJET":"2C","MODE":"examen","T0":1796386560,"FIN":1796392260,"RENDU":0,"CODE":"","X":"","FX":"","Y":"","FY":"","C":"","M1":"","BC":"feature/banner","LBR":"<h1>Ma Liste de Courses - Promo</h1>","FINAL":"<h1>Ma Liste de Courses - Accueil</h1>"};
